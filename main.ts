@@ -1,0 +1,10 @@
+music.play(music.stringPlayable("- - - - - - - - ", 120), music.PlaybackMode.UntilDone)
+serial.writeLine("- - - - - - - - ")
+serial.writeValue("10", 12)
+music.rest(Math.SQRT1_2)
+music.rest(music.beat(BeatFraction.Whole))
+basic.forever(function () {
+    input.calibrateCompass()
+    led.plot(0, 0)
+    basic.showString("Hello!")
+})
